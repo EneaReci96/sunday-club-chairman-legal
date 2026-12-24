@@ -1,11 +1,8 @@
-# Privacy Policy — Sunday Club Chairman
+# Privacy policy, Sunday Club Chairman
 
-**Last updated**: 10 September 2026
-**Version**: 1.1
-**Application**: Sunday Club Chairman (iOS + Android)
-**Data controller**: Enea Reci (contact: enea.reci96@gmail.com)
+> A formatted version is on [this page](https://eneareci96.github.io/sunday-club-chairman-legal/privacy/#en).
 
----
+Last updated: 24 December 2026. Version 1.2, for iPhone, iPad and Android
 
 ## 1. The 30-second version
 
@@ -100,7 +97,7 @@ You have the right of access, rectification, erasure, restriction, objection and
 
 - **Turn usage data off**: *Settings → Privacy*, one switch. Takes effect immediately.
 - **Delete your saves**: uninstall the app.
-- **Request deletion of crash reports**: write to enea.reci96@gmail.com. Because the reports contain no identifying data, tracing them requires the date and your device model.
+- **Request deletion of crash reports**: write to [info@recitechnologies.it](mailto:info@recitechnologies.it). Because the reports contain no identifying data, tracing them requires the date and your device model.
 - **Complain**: you may contact your national data protection authority (in Italy, garanteprivacy.it).
 
 **Retention**: crash reports are kept for 90 days; usage events for 12 months.
@@ -109,9 +106,13 @@ You have the right of access, rectification, erasure, restriction, objection and
 
 Any substantial update will be published here with a new version and date, and earlier versions remain available. If a future version introduces new data collection, this policy will be updated **before** that collection starts.
 
-### What changed since 1.0
+### What changed since 1.1
 
-Version 1.0 stated that no analytics or crash-reporting SDK was present. **That was not accurate**: Sentry and PostHog were already in the app. This version says so, describes what they collect, and at the same time usage telemetry was switched **off by default** so that it now requires your consent.
+Only the contact details and the publisher, which is now a registered business. The data collected is the same.
+
+### What had changed since 1.0
+
+Version 1.0 stated that no analytics or crash-reporting SDK was present. **That was not accurate**: Sentry and PostHog were already in the app. Version 1.1 said so, described what they collect, and at the same time usage telemetry was switched **off by default** so that it now requires your consent.
 
 ## 10. Game data and fair play
 
@@ -119,11 +120,7 @@ Player names, clubs, kingdoms and tournaments are **procedurally generated** fro
 
 ## 11. Contact
 
-- **Email**: enea.reci96@gmail.com
-- **Controller**: Enea Reci, Italy
+- **Data controller**: Enea Reci, trading as Reci Technologies (RECI ENEA, sole proprietorship, Italy), VAT number IT13546960017
+- **Email**: [info@recitechnologies.it](mailto:info@recitechnologies.it)
 
----
-
-**Earlier versions**: `privacy-v1.0.en.md` (22 April 2026).
-
-**Translations**: Italian version in `privacy-v1.1.it.md`.
+Previous version: 1.1, 10 September 2026. The texts published before this one stay in the [document history](https://gist.github.com/EneaReci96/b807ee57223c3372308e617b29cc7f13/revisions).

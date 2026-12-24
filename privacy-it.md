@@ -1,11 +1,8 @@
-# Informativa sulla Privacy — Sunday Club Chairman
+# Informativa sulla privacy, Sunday Club Chairman
 
-**Ultimo aggiornamento**: 10 settembre 2026
-**Versione**: 1.1
-**Applicazione**: Sunday Club Chairman (iOS + Android)
-**Titolare del trattamento**: Enea Reci (contatto: enea.reci96@gmail.com)
+> La versione impaginata è su [questa pagina](https://eneareci96.github.io/sunday-club-chairman-legal/privacy/). English version below.
 
----
+Ultimo aggiornamento: 24 dicembre 2026. Versione 1.2, per iPhone, iPad e Android
 
 ## 1. Premessa in 30 secondi
 
@@ -100,7 +97,7 @@ Hai diritto di accesso, rettifica, cancellazione, limitazione, opposizione e por
 
 - **Spegnere i dati d'uso**: *Impostazioni → Privacy*, interruttore. Effetto immediato.
 - **Cancellare i salvataggi**: disinstalla l'app.
-- **Chiedere la cancellazione dei rapporti di errore**: scrivi a enea.reci96@gmail.com. Poiché i rapporti non contengono dati identificativi, per rintracciarli servirà indicare data e modello del dispositivo.
+- **Chiedere la cancellazione dei rapporti di errore**: scrivi a [info@recitechnologies.it](mailto:info@recitechnologies.it). Poiché i rapporti non contengono dati identificativi, per rintracciarli servirà indicare data e modello del dispositivo.
 - **Reclamo**: puoi rivolgerti al Garante per la protezione dei dati personali (garanteprivacy.it).
 
 **Conservazione**: i rapporti di errore sono conservati 90 giorni; gli eventi d'uso 12 mesi.
@@ -109,9 +106,13 @@ Hai diritto di accesso, rettifica, cancellazione, limitazione, opposizione e por
 
 Ogni aggiornamento sostanziale sarà pubblicato qui con una nuova versione e una nuova data, e le versioni precedenti restano consultabili. Se una futura versione introdurrà una raccolta dati nuova, l'informativa sarà aggiornata **prima** dell'attivazione.
 
-### Cosa è cambiato dalla 1.0
+### Cosa è cambiato dalla 1.1
 
-La versione 1.0 dichiarava che nessun SDK di analytics o crash reporting fosse presente. **Non era esatto**: Sentry e PostHog erano già nell'app. Questa versione lo dice, descrive che cosa raccolgono, e nello stesso momento la telemetria d'uso è stata **spenta di default** perché richieda il tuo consenso.
+Solo i contatti e i dati di chi pubblica il gioco, che ora è una ditta. I dati raccolti sono gli stessi.
+
+### Cosa era cambiato dalla 1.0
+
+La versione 1.0 dichiarava che nessun SDK di analytics o crash reporting fosse presente. **Non era esatto**: Sentry e PostHog erano già nell'app. La versione 1.1 lo ha detto, ha descritto che cosa raccolgono, e nello stesso momento la telemetria d'uso è stata **spenta di default** perché richieda il tuo consenso.
 
 ## 10. Dati del gioco e fair play
 
@@ -119,11 +120,7 @@ Nomi di giocatori, club, regni e tornei sono **generati proceduralmente** a part
 
 ## 11. Contatti
 
-- **Email**: enea.reci96@gmail.com
-- **Titolare**: Enea Reci, Italia
+- **Titolare del trattamento**: Enea Reci, con la ditta individuale RECI ENEA (nome commerciale Reci Technologies), partita IVA 13546960017
+- **Email**: [info@recitechnologies.it](mailto:info@recitechnologies.it)
 
----
-
-**Versioni precedenti**: `privacy-v1.0.it.md` (22 aprile 2026).
-
-**Traduzioni**: versione inglese in `privacy-v1.1.en.md`.
+Versione precedente: 1.1, del 10 settembre 2026. I testi pubblicati prima di questo restano nella [cronologia del documento](https://gist.github.com/EneaReci96/b807ee57223c3372308e617b29cc7f13/revisions).
