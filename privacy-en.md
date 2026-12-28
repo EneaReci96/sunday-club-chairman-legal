@@ -3,7 +3,7 @@
 > A formatted version is on [this page](https://eneareci96.github.io/sunday-club-chairman-legal/privacy/#en).
 
 
-Last updated: 27 December 2026. Version 1.3, for iPhone, iPad and Android
+Last updated: 28 December 2026. Version 1.3, for iPhone, iPad and Android
 
 ## 1. The 30-second version
 
