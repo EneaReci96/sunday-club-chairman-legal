@@ -87,7 +87,7 @@ The app is **free**. There are no in-app purchases, virtual currencies, loot box
 
 ## 7. Children
 
-The app is not specifically aimed at children, but contains nothing unsuitable (no violence, no strong language, no gambling). Suggested rating: **PEGI 3 / ESRB Everyone**.
+The app is not aimed at children: it is meant for players aged 13 and over. There is no gambling and no graphic violence; a few fictional sponsors are beers, wines or whiskies, and the story mentions old wars. Age ratings: **PEGI 3, ESRB Everyone 10+, App Store 13+**.
 
 We do not knowingly collect identifying data from users of any age.
 

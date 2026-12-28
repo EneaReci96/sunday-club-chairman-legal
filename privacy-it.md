@@ -87,7 +87,7 @@ L'app è **gratuita**. Non ci sono acquisti in-app, valute virtuali, loot box, a
 
 ## 7. Bambini
 
-L'app non è pensata esplicitamente per bambini, ma non contiene contenuti inadatti (no violenza, no linguaggio forte, no gioco d'azzardo). Età consigliata: **PEGI 3 / ESRB Everyone**.
+L'app non è pensata per bambini: si rivolge a chi ha almeno 13 anni. Non c'è gioco d'azzardo né violenza esplicita; qualche sponsor inventato è una birra, un vino o un whisky, e il racconto parla di guerre antiche. Classificazioni: **PEGI 3, ESRB Everyone 10+, App Store 13+**.
 
 Non raccogliamo consapevolmente dati identificativi da utenti di alcuna età.
 
