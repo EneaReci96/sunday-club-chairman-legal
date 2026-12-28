@@ -3,7 +3,7 @@
 > A formatted version is on [this page](https://eneareci96.github.io/sunday-club-chairman-legal/privacy/#en).
 
 
-Last updated: 28 December 2026. Version 1.3, for iPhone, iPad and Android
+Last updated: 28 December 2026. Version 1.4, for iPhone, iPad and Android
 
 ## 1. The 30-second version
 
@@ -75,6 +75,10 @@ Legal basis: your consent (GDPR art. 6(1)(a)), withdrawable at any time from the
 
 Since 1.1.0 the game is built on **Godot Engine**, which sends nothing outside the device. The list of third-party components and their licences can be read in the game, under *Settings → Licences*, since version 1.1.1. Versions up to 1.0.39 were built on Expo (React Native).
 
+### 4.5 Where the data is kept
+
+Sentry and PostHog store the data in the European Union. However, they are United States companies and may also process it there, under the safeguards required by European rules (Data Privacy Framework and standard contractual clauses).
+
 ## 5. Notifications
 
 The app can show **local** notifications (e.g. "It's match day!") scheduled directly on your device. No server sends us notifications, and we do not know which ones you see or tap.
@@ -110,7 +114,11 @@ You have the right of access, rectification, erasure, restriction, objection and
 
 Any substantial update will be published here with a new version and date, and earlier versions remain available. If a future version introduces new data collection, this policy will be updated **before** that collection starts.
 
-### What changed since 1.2
+### What changed since 1.3
+
+Added section 4.5: it says that Sentry and PostHog may also process the data in the United States. The data collected is the same.
+
+### What had changed since 1.2
 
 The game was rebuilt (version 1.1.0) and collects **less** than before: no automatic crash reports and no usage data. Only the message you choose to send us remains. Since 1.1.1 there are the optional purchases described in section 6.
 
@@ -131,4 +139,4 @@ Player names, clubs, kingdoms and tournaments are **procedurally generated** fro
 - **Data controller**: Enea Reci, trading as Reci Technologies (RECI ENEA, sole proprietorship, Italy), VAT number IT13546960017
 - **Email**: [info@recitechnologies.it](mailto:info@recitechnologies.it)
 
-Previous version: 1.2, 24 December 2026. The texts published before this one stay in the [document history](https://gist.github.com/EneaReci96/b807ee57223c3372308e617b29cc7f13/revisions).
+Previous version: 1.3, 28 December 2026. The texts published before this one stay in the [document history](https://gist.github.com/EneaReci96/b807ee57223c3372308e617b29cc7f13/revisions).

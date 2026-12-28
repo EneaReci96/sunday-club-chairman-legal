@@ -3,7 +3,7 @@
 > La versione impaginata è su [questa pagina](https://eneareci96.github.io/sunday-club-chairman-legal/privacy/). English version below.
 
 
-Ultimo aggiornamento: 28 dicembre 2026. Versione 1.3, per iPhone, iPad e Android
+Ultimo aggiornamento: 28 dicembre 2026. Versione 1.4, per iPhone, iPad e Android
 
 ## 1. Premessa in 30 secondi
 
@@ -75,6 +75,10 @@ Base giuridica: il tuo consenso (art. 6.1.a GDPR), revocabile in qualsiasi momen
 
 Dalla 1.1.0 il gioco è costruito su **Godot Engine**, che non invia nulla all'esterno. L'elenco dei componenti di altri e le loro licenze si leggono nel gioco, in *Impostazioni → Licenze*, dalla versione 1.1.1. Le versioni fino alla 1.0.39 erano costruite su Expo (React Native).
 
+### 4.5 Dove stanno i dati
+
+Sentry e PostHog conservano i dati nell'Unione Europea. Sono però aziende degli Stati Uniti e possono trattarli anche lì, con le garanzie previste dalle regole europee (Data Privacy Framework e clausole contrattuali standard).
+
 ## 5. Notifiche
 
 L'app può mostrare notifiche **locali** (es. «È arrivato il giorno della partita!») pianificate direttamente sul dispositivo. Non esiste un server che ci invii notifiche, e non sappiamo quali visualizzi o tocchi.
@@ -110,7 +114,11 @@ Hai diritto di accesso, rettifica, cancellazione, limitazione, opposizione e por
 
 Ogni aggiornamento sostanziale sarà pubblicato qui con una nuova versione e una nuova data, e le versioni precedenti restano consultabili. Se una futura versione introdurrà una raccolta dati nuova, l'informativa sarà aggiornata **prima** dell'attivazione.
 
-### Cosa è cambiato dalla 1.2
+### Cosa è cambiato dalla 1.3
+
+Aggiunto il punto 4.5: dice che Sentry e PostHog possono trattare i dati anche negli Stati Uniti. I dati raccolti sono gli stessi.
+
+### Cosa era cambiato dalla 1.2
 
 Il gioco è stato rifatto (versione 1.1.0) e raccoglie **meno** di prima: niente rapporti di errore automatici e niente dati d'uso. Resta solo il messaggio che scegli di mandarci. Dalla 1.1.1 ci sono gli acquisti facoltativi descritti al punto 6.
 
@@ -131,4 +139,4 @@ Nomi di giocatori, club, regni e tornei sono **generati proceduralmente** a part
 - **Titolare del trattamento**: Enea Reci, con la ditta individuale RECI ENEA (nome commerciale Reci Technologies), partita IVA 13546960017
 - **Email**: [info@recitechnologies.it](mailto:info@recitechnologies.it)
 
-Versione precedente: 1.2, del 24 dicembre 2026. I testi pubblicati prima di questo restano nella [cronologia del documento](https://gist.github.com/EneaReci96/b807ee57223c3372308e617b29cc7f13/revisions).
+Versione precedente: 1.3, del 28 dicembre 2026. I testi pubblicati prima di questo restano nella [cronologia del documento](https://gist.github.com/EneaReci96/b807ee57223c3372308e617b29cc7f13/revisions).
